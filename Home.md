@@ -1,1 +1,2 @@
-Welcome to the documents wiki!
+言語やツールのTips
+- [bootstrap](bootstrap)
